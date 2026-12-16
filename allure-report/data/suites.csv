@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","14977","TC002 - Add Employee","chromium","2026-12-14","passed","2026-12-14","","TC002.spec.ts","",""
+"","3097","TC001 - Login and Logout","chromium","2026-12-14","passed","2026-12-14","","TC001.spec.ts","",""

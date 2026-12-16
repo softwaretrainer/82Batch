@@ -1,0 +1,1 @@
+[{"uid":"5d81100de3f84e85","name":"TC001 - Login and Logout","time":{"start":1797230480322,"stop":1797230483419,"duration":3097},"status":"passed","severity":"normal"},{"uid":"74425e775cd99e35","name":"TC002 - Add Employee","time":{"start":1797230484260,"stop":1797230499237,"duration":14977},"status":"passed","severity":"normal"}]
